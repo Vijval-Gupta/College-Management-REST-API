@@ -1,6 +1,6 @@
 # College Management REST API
 
-A backend application built with **Java, Spring Boot, Spring Data JPA, Hibernate, and PostgreSQL** to manage students, departments, and courses through RESTful APIs.
+A backend learning application built with **Java, Spring Boot, Spring Data JPA, Hibernate, and PostgreSQL** to manage students, departments, and courses through RESTful APIs.
 
 The application provides endpoints for creating, retrieving, updating, and deleting records. It also manages relationships between students, departments, and courses, with DTOs used to structure API requests and responses.
 
