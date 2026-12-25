@@ -1,8 +1,10 @@
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Controller;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.vijval.studentmanager.Security.Entity_DTO.RegisterRequest;
+import org.vijval.studentmanager.Security.Service.UserService;
 
 @RestController
 @RequestMapping("/api/users")

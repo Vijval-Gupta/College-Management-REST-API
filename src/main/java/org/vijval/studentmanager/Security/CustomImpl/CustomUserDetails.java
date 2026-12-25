@@ -1,7 +1,8 @@
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.CustomImpl;
 
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
+import org.vijval.studentmanager.Security.Entity_DTO.User;
 
 import java.util.Collection;
 import java.util.List;

@@ -1,4 +1,4 @@
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Entity_DTO;
 
 import jakarta.persistence.*;
 

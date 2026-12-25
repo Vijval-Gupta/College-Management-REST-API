@@ -1,5 +1,5 @@
 
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Config;
 
 import com.nimbusds.jose.jwk.source.ImmutableSecret;
 import org.springframework.beans.factory.annotation.Value;

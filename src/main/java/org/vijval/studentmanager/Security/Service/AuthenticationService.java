@@ -1,5 +1,5 @@
 
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Service;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.authentication.AuthenticationManager;
@@ -7,6 +7,8 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
+import org.vijval.studentmanager.Security.Entity_DTO.AuthRequest;
+import org.vijval.studentmanager.Security.Entity_DTO.AuthResponse;
 
 @Service
 public class AuthenticationService {

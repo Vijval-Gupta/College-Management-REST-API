@@ -1,5 +1,5 @@
 
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Service;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.core.userdetails.UserDetails;

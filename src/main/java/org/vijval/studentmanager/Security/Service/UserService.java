@@ -1,7 +1,10 @@
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Service;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
+import org.vijval.studentmanager.Security.Entity_DTO.RegisterRequest;
+import org.vijval.studentmanager.Security.Repository.UserRepository;
+import org.vijval.studentmanager.Security.Entity_DTO.User;
 
 @Service
 public class UserService {

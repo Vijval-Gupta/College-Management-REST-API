@@ -1,20 +1,12 @@
-package org.vijval.studentmanager.Security;
 
-public class RegisterRequest {
+package org.vijval.studentmanager.Security.Entity_DTO;
 
-    private String name;
+public class AuthRequest {
+
     private String email;
     private String password;
 
-    public RegisterRequest() {
-    }
-
-    public String getName() {
-        return name;
-    }
-
-    public void setName(String name) {
-        this.name = name;
+    public AuthRequest() {
     }
 
     public String getEmail() {

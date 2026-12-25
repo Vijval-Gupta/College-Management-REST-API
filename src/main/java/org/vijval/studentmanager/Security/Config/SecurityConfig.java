@@ -1,4 +1,4 @@
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

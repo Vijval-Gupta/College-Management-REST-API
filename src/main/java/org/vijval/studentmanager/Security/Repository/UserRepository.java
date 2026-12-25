@@ -1,6 +1,7 @@
-package org.vijval.studentmanager.Security;
+package org.vijval.studentmanager.Security.Repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.vijval.studentmanager.Security.Entity_DTO.User;
 
 import java.util.Optional;
 
