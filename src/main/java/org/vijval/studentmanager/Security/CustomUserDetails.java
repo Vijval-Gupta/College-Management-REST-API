@@ -8,36 +8,28 @@ import java.util.List;
 
 public class CustomUserDetails implements UserDetails {
 
-    private final Long id;
-    private final String name;
-    private final String email;
-    private final String password;
-    private final boolean enabled;
+    private final User user;
 
     public CustomUserDetails(User user) {
-        this.id = user.getId();
-        this.name = user.getName();
-        this.email = user.getEmail();
-        this.password = user.getPassword();
-        this.enabled = user.isEnabled();
+        this.user = user;
     }
 
     public Long getId() {
-        return id;
+        return user.getId();
     }
 
     public String getName() {
-        return name;
+        return user.getName();
     }
 
     @Override
     public String getUsername() {
-        return email;
+        return user.getEmail();
     }
 
     @Override
     public String getPassword() {
-        return password;
+        return user.getPassword();
     }
 
     @Override
@@ -62,6 +54,6 @@ public class CustomUserDetails implements UserDetails {
 
     @Override
     public boolean isEnabled() {
-        return enabled;
+        return user.isEnabled();
     }
 }
