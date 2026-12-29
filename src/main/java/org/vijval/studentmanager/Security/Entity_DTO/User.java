@@ -1,9 +1,18 @@
+
 package org.vijval.studentmanager.Security.Entity_DTO;
 
 import jakarta.persistence.*;
 
 @Entity
-@Table(name = "users")
+@Table(
+        name = "users",
+        uniqueConstraints = {
+                @UniqueConstraint(
+                        name = "uk_user_provider_identity",
+                        columnNames = {"provider", "provider_user_id"}
+                )
+        }
+)
 public class User {
 
     @Id
@@ -16,11 +25,20 @@ public class User {
     @Column(nullable = false, unique = true)
     private String email;
 
-    @Column(nullable = false)
+    @Column(nullable = true)
     private String password;
 
     @Column(nullable = false)
     private boolean enabled = true;
+
+    @Column(nullable = false, length = 20)
+    private String provider = "LOCAL";
+
+    @Column(name = "provider_user_id")
+    private String providerUserId;
+
+    @Column(nullable = false, length = 30)
+    private String role = "ROLE_USER";
 
     public User() {
     }
@@ -30,6 +48,8 @@ public class User {
         this.email = email;
         this.password = password;
         this.enabled = true;
+        this.provider = "LOCAL";
+        this.role = "ROLE_USER";
     }
 
     public Long getId() {
@@ -70,5 +90,29 @@ public class User {
 
     public void setEnabled(boolean enabled) {
         this.enabled = enabled;
+    }
+
+    public String getProvider() {
+        return provider;
+    }
+
+    public void setProvider(String provider) {
+        this.provider = provider;
+    }
+
+    public String getProviderUserId() {
+        return providerUserId;
+    }
+
+    public void setProviderUserId(String providerUserId) {
+        this.providerUserId = providerUserId;
+    }
+
+    public String getRole() {
+        return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
     }
 }

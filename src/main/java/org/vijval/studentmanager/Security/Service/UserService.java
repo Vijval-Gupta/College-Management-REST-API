@@ -1,3 +1,4 @@
+
 package org.vijval.studentmanager.Security.Service;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -32,6 +33,9 @@ public class UserService {
                 request.getEmail(),
                 encodedPassword
         );
+
+        user.setProvider("LOCAL");
+        user.setRole("ROLE_USER");
 
         userRepository.save(user);
     }
